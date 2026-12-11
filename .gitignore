@@ -27,3 +27,22 @@
 make-profile.sh
 *.DS_Store
 [Tt]humbs.db
+
+# Model weights
+*.w
+*.bin
+*.partial
+
+# Build files
+/2048
+*.o
+*.exe
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+*.pem
