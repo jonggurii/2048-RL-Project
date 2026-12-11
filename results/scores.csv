@@ -1,0 +1,8 @@
+model,phase,training_games,depth,evaluation_games,seed,mean_score,max_score,reach_2048_pct,reach_8192_pct,reach_16384_pct,engine_seconds
+V1,checkpoint_eval,10000,3,20,eval2027,17908,35632,10,0,0,6.597
+V1,checkpoint_eval,610000,3,20,eval2027,156771,175320,100,95,0,34.307
+V1,checkpoint_eval,910000,3,20,eval2027,150295,183916,100,90,0,35.044
+V1,checkpoint_eval,1010000,3,20,eval2027,156831,175364,100,100,0,34.289
+V1,benchmark,1010000,1,100,eval2028,131660,253608,99,77,1,0.370
+V1,benchmark,1010000,2,100,eval2028,147163,176476,100,90,0,11.710
+V1,benchmark,1010000,3,100,eval2028,152361,312420,100,93,1,146.130

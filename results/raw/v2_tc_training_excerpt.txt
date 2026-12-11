@@ -1,0 +1,440 @@
+user@host:~/TDL2048$ set -o pipefail
+
+./2048 \
+    -n 8x6patt@2 \
+    -@ 0,16384 \
+    -i model_1010k_backup.w \
+    -t 100 \
+    -a 1.0 \
+    -p 8 \
+    -o model_v2_tc.w \
+    2>&1 | tee logs/train_v2_tc.log
+TDL2048+ by Hung Guei
+Develop Rev.a99f620 (GCC 13.3.0 C++202002 @ 2026-12-11 14:02:36)
+./2048 -n 8x6patt@2 -@ 0,16384 -i model_1010k_backup.w -t 100 -a 1.0 -p 8 -o model_v2_tc.w 
+time = 2026-12-11 15:39:23.899
+seed = 9e4129bf
+alpha = 1.0
+lambda = 0, step = 1
+stage = {0,16384}, block = 65536
+search = 1p, cache = none
+thread = 8x
+
+00012456[16M] : 012456 37b26a fedba9 c84d95 cde89a fb7ea6 321765 048159
+00456789[16M] : 456789 26ae15 ba9876 d951ea 89ab45 ea62d9 7654ba 159d26
+00012345[16M] : 012345 37bf26 fedcba c840d9 cdef89 fb73ea 321076 048c15
+00234569[16M] : 234569 bf26a5 dcba96 40d95a ef89a5 73ea69 10765a 8c1596
+0001259a[16M] : 01259a 37b659 feda65 c849a6 cde956 fb7a95 3216a9 04856a
+00345678[16M] : 345678 f26ae1 cba987 0d951e f89ab4 3ea62d 07654b c159d2
+00134567[16M] : 134567 7f26ae ecba98 80d951 df89ab b3ea62 207654 4c159d
+0001489a[16M] : 01489a 372159 feb765 c8dea6 cd8456 fbed95 327ba9 04126a
+10012456[16M] : 012456 37b26a fedba9 c84d95 cde89a fb7ea6 321765 048159
+10456789[16M] : 456789 26ae15 ba9876 d951ea 89ab45 ea62d9 7654ba 159d26
+10012345[16M] : 012345 37bf26 fedcba c840d9 cdef89 fb73ea 321076 048c15
+10234569[16M] : 234569 bf26a5 dcba96 40d95a ef89a5 73ea69 10765a 8c1596
+1001259a[16M] : 01259a 37b659 feda65 c849a6 cde956 fb7a95 3216a9 04856a
+10345678[16M] : 345678 f26ae1 cba987 0d951e f89ab4 3ea62d 07654b c159d2
+10134567[16M] : 134567 7f26ae ecba98 80d951 df89ab b3ea62 207654 4c159d
+1001489a[16M] : 01489a 372159 feb765 c8dea6 cd8456 fbed95 327ba9 04126a
+
+optimize: 100 mode=stage
+
+001/012 41116ms 136588.38ops [4]
+local:  avg=133782 max=385408 tile=16384 win=97.50%
+total:  avg=133782 max=385408 tile=16384 win=97.50%
+
+001/013 41434ms 136750.66ops [1]
+local:  avg=134822 max=321848 tile=16384 win=98.70%
+total:  avg=134822 max=321848 tile=16384 win=98.70%
+
+001/012 41538ms 136892.36ops [5]
+local:  avg=135170 max=315656 tile=16384 win=98.20%
+total:  avg=135170 max=315656 tile=16384 win=98.20%
+
+001/012 41784ms 137816.03ops [6]
+local:  avg=137264 max=257288 tile=16384 win=97.50%
+total:  avg=137264 max=257288 tile=16384 win=97.50%
+
+001/013 42073ms 133735.82ops [0]
+local:  avg=134036 max=314760 tile=16384 win=97.40%
+total:  avg=134036 max=314760 tile=16384 win=97.40%
+
+001/012 42393ms 133782.72ops [7]
+local:  avg=134909 max=286108 tile=16384 win=98.40%
+total:  avg=134909 max=286108 tile=16384 win=98.40%
+
+001/013 42596ms 132488.52ops [3]
+local:  avg=134223 max=336432 tile=16384 win=98.10%
+total:  avg=134223 max=336432 tile=16384 win=98.10%
+
+001/013 43443ms 130801.35ops [2]
+local:  avg=135297 max=309132 tile=16384 win=98.50%
+total:  avg=135297 max=309132 tile=16384 win=98.50%
+
+002/012 41034ms 142793.03ops [4]
+local:  avg=139768 max=338860 tile=16384 win=98.80%
+total:  avg=136775 max=385408 tile=16384 win=98.15%
+
+002/013 41442ms 141824.55ops [1]
+local:  avg=140264 max=349336 tile=16384 win=98.70%
+total:  avg=137543 max=349336 tile=16384 win=98.70%
+
+002/012 41573ms 138040.94ops [5]
+local:  avg=136643 max=333616 tile=16384 win=98.00%
+total:  avg=135906 max=333616 tile=16384 win=98.10%
+
+002/012 41176ms 141354.72ops [7]
+local:  avg=138797 max=332772 tile=16384 win=98.50%
+total:  avg=136853 max=332772 tile=16384 win=98.45%
+
+002/012 41891ms 139547.16ops [6]
+local:  avg=139483 max=345752 tile=16384 win=98.80%
+total:  avg=138374 max=345752 tile=16384 win=98.15%
+
+002/013 44348ms 132212.37ops [0]
+local:  avg=139774 max=315448 tile=16384 win=98.80%
+total:  avg=136905 max=315448 tile=16384 win=98.10%
+
+002/013 44522ms 131778.78ops [3]
+local:  avg=139974 max=308820 tile=16384 win=98.50%
+total:  avg=137099 max=336432 tile=16384 win=98.30%
+
+002/013 44761ms 130394.92ops [2]
+local:  avg=139255 max=332968 tile=16384 win=98.90%
+total:  avg=137276 max=332968 tile=16384 win=98.70%
+
+003/012 44802ms 131286.24ops [4]
+local:  avg=140199 max=342728 tile=16384 win=97.70%
+total:  avg=137916 max=385408 tile=16384 win=98.00%
+
+003/013 44265ms 133702.07ops [1]
+local:  avg=141120 max=339204 tile=16384 win=99.50%
+total:  avg=138735 max=349336 tile=16384 win=98.97%
+
+003/012 44730ms 132030.65ops [5]
+local:  avg=140829 max=340588 tile=16384 win=99.00%
+total:  avg=137547 max=340588 tile=16384 win=98.40%
+
+003/012 45097ms 131091.74ops [6]
+local:  avg=141233 max=319496 tile=16384 win=98.40%
+total:  avg=139327 max=345752 tile=16384 win=98.23%
+
+003/012 45253ms 129521.23ops [7]
+local:  avg=139669 max=340248 tile=16384 win=97.60%
+total:  avg=137792 max=340248 tile=16384 win=98.17%
+
+003/013 43660ms 134378.15ops [0]
+local:  avg=139727 max=316096 tile=16384 win=98.00%
+total:  avg=137846 max=316096 tile=16384 win=98.07%
+
+003/013 43186ms 136037.30ops [3]
+local:  avg=140065 max=332232 tile=16384 win=97.90%
+total:  avg=138088 max=336432 tile=16384 win=98.17%
+
+003/013 43023ms 137833.23ops [2]
+local:  avg=141526 max=353108 tile=16384 win=98.60%
+total:  avg=138693 max=353108 tile=16384 win=98.67%
+
+004/012 47523ms 125800.52ops [4]
+local:  avg=142840 max=378556 tile=16384 win=98.20%
+total:  avg=139147 max=385408 tile=16384 win=98.05%
+
+004/013 47459ms 125187.17ops [1]
+local:  avg=141856 max=340188 tile=16384 win=98.00%
+total:  avg=139515 max=349336 tile=16384 win=98.72%
+
+004/012 46738ms 126874.00ops [6]
+local:  avg=141542 max=341048 tile=16384 win=99.30%
+total:  avg=139880 max=345752 tile=16384 win=98.50%
+
+004/012 48225ms 124045.56ops [5]
+local:  avg=142654 max=344292 tile=16384 win=98.40%
+total:  avg=138824 max=344292 tile=16384 win=98.40%
+
+004/012 48709ms 123358.52ops [7]
+local:  avg=143465 max=342052 tile=16384 win=98.10%
+total:  avg=139210 max=342052 tile=16384 win=98.15%
+
+004/013 48694ms 123541.63ops [3]
+local:  avg=143678 max=343220 tile=16384 win=98.70%
+total:  avg=139485 max=343220 tile=16384 win=98.30%
+
+004/013 49039ms 123118.46ops [0]
+local:  avg=144158 max=338672 tile=16384 win=98.10%
+total:  avg=139424 max=338672 tile=16384 win=98.08%
+
+004/013 48746ms 119915.75ops [2]
+local:  avg=139179 max=341548 tile=16384 win=98.80%
+total:  avg=138814 max=353108 tile=16384 win=98.70%
+
+005/013 53141ms 114823.17ops [1]
+local:  avg=145861 max=339648 tile=16384 win=98.70%
+total:  avg=140785 max=349336 tile=16384 win=98.72%
+
+005/012 53590ms 112546.93ops [4]
+local:  avg=144128 max=340740 tile=16384 win=98.60%
+total:  avg=140143 max=385408 tile=16384 win=98.16%
+
+005/012 53200ms 113699.79ops [5]
+local:  avg=144354 max=346356 tile=16384 win=98.90%
+total:  avg=139930 max=346356 tile=16384 win=98.50%
+
+005/012 54096ms 114092.22ops [6]
+local:  avg=147744 max=378828 tile=16384 win=98.90%
+total:  avg=141453 max=378828 tile=16384 win=98.58%
+
+005/012 53749ms 112094.59ops [7]
+local:  avg=143839 max=334036 tile=16384 win=98.70%
+total:  avg=140136 max=342052 tile=16384 win=98.26%
+
+005/013 54311ms 111323.25ops [3]
+local:  avg=144488 max=345680 tile=16384 win=98.30%
+total:  avg=140486 max=345680 tile=16384 win=98.30%
+
+005/013 54013ms 111992.96ops [2]
+local:  avg=144476 max=333368 tile=16384 win=98.80%
+total:  avg=139947 max=353108 tile=16384 win=98.72%
+
+005/013 55146ms 110180.41ops [0]
+local:  avg=145161 max=333456 tile=16384 win=98.80%
+total:  avg=140571 max=338672 tile=16384 win=98.22%
+
+006/013 51107ms 118642.18ops [1]
+local:  avg=144993 max=342192 tile=16384 win=97.90%
+total:  avg=141486 max=349336 tile=16384 win=98.58%
+
+006/012 51233ms 120015.69ops [4]
+local:  avg=147135 max=351176 tile=16384 win=98.40%
+total:  avg=141309 max=385408 tile=16384 win=98.20%
+
+006/012 50641ms 120505.58ops [5]
+local:  avg=145807 max=362124 tile=16384 win=98.10%
+total:  avg=140910 max=362124 tile=16384 win=98.43%
+
+006/012 50561ms 121462.85ops [6]
+local:  avg=146903 max=339968 tile=16384 win=98.90%
+total:  avg=142361 max=378828 tile=16384 win=98.63%
+
+006/012 51575ms 117222.32ops [7]
+local:  avg=144538 max=366728 tile=16384 win=98.30%
+total:  avg=140870 max=366728 tile=16384 win=98.27%
+
+006/013 51050ms 119753.46ops [3]
+local:  avg=146133 max=348328 tile=16384 win=98.00%
+total:  avg=141427 max=348328 tile=16384 win=98.25%
+
+006/013 51912ms 118545.25ops [2]
+local:  avg=147241 max=367660 tile=16384 win=98.90%
+total:  avg=141162 max=367660 tile=16384 win=98.75%
+
+006/013 52029ms 115883.53ops [0]
+local:  avg=143793 max=334788 tile=16384 win=98.40%
+total:  avg=141108 max=338672 tile=16384 win=98.25%
+
+007/013 54421ms 110852.28ops [1]
+local:  avg=143979 max=351492 tile=16384 win=98.10%
+total:  avg=141842 max=351492 tile=16384 win=98.51%
+
+007/012 54138ms 114785.05ops [4]
+local:  avg=148789 max=366024 tile=16384 win=99.10%
+total:  avg=142377 max=385408 tile=16384 win=98.33%
+
+007/012 53921ms 116180.56ops [5]
+local:  avg=149947 max=352724 tile=16384 win=99.10%
+total:  avg=142201 max=362124 tile=16384 win=98.53%
+
+007/012 54729ms 112800.33ops [6]
+local:  avg=147632 max=385036 tile=16384 win=98.90%
+total:  avg=143114 max=385036 tile=16384 win=98.67%
+
+007/012 54802ms 111029.23ops [7]
+local:  avg=145332 max=343108 tile=16384 win=97.80%
+total:  avg=141507 max=366728 tile=16384 win=98.20%
+
+007/013 53539ms 114787.09ops [3]
+local:  avg=147230 max=348276 tile=16384 win=98.60%
+total:  avg=142256 max=348328 tile=16384 win=98.30%
+
+007/013 54569ms 112861.29ops [2]
+local:  avg=147326 max=342712 tile=16384 win=97.80%
+total:  avg=142043 max=367660 tile=16384 win=98.61%
+
+007/013 55683ms 111988.24ops [0]
+local:  avg=149095 max=349752 tile=16384 win=99.00%
+total:  avg=142249 max=349752 tile=16384 win=98.36%
+
+008/012 51228ms 120803.58ops [4]
+local:  avg=147876 max=356876 tile=16384 win=98.40%
+total:  avg=143065 max=385408 tile=16384 win=98.34%
+
+008/012 50955ms 121817.82ops [5]
+local:  avg=148497 max=349776 tile=16384 win=98.10%
+total:  avg=142988 max=362124 tile=16384 win=98.47%
+
+008/013 51509ms 118890.99ops [1]
+local:  avg=146242 max=343000 tile=16384 win=97.50%
+total:  avg=142392 max=351492 tile=16384 win=98.39%
+
+008/012 51271ms 120054.71ops [6]
+local:  avg=147165 max=362556 tile=16384 win=98.40%
+total:  avg=143621 max=385036 tile=16384 win=98.64%
+
+008/012 50895ms 122877.89ops [7]
+local:  avg=149531 max=349848 tile=16384 win=99.60%
+total:  avg=142510 max=366728 tile=16384 win=98.38%
+
+008/013 50651ms 122308.40ops [3]
+local:  avg=148138 max=341964 tile=16384 win=98.80%
+total:  avg=142991 max=348328 tile=16384 win=98.36%
+
+008/013 51732ms 119917.59ops [2]
+local:  avg=148409 max=385156 tile=16384 win=98.00%
+total:  avg=142839 max=385156 tile=16384 win=98.54%
+
+008/013 50661ms 123068.00ops [0]
+local:  avg=149348 max=349448 tile=16384 win=98.50%
+total:  avg=143137 max=349752 tile=16384 win=98.38%
+
+009/012 53773ms 114149.15ops [4]
+local:  avg=146881 max=337488 tile=16384 win=97.90%
+total:  avg=143489 max=385408 tile=16384 win=98.29%
+
+009/013 54246ms 113469.68ops [1]
+local:  avg=147290 max=358684 tile=16384 win=98.90%
+total:  avg=142936 max=358684 tile=16384 win=98.44%
+
+009/012 54288ms 115516.91ops [5]
+local:  avg=150403 max=334652 tile=16384 win=98.90%
+total:  avg=143812 max=362124 tile=16384 win=98.52%
+
+009/012 54708ms 114914.29ops [6]
+local:  avg=150560 max=360452 tile=16384 win=99.20%
+total:  avg=144392 max=385036 tile=16384 win=98.70%
+
+009/012 54210ms 115465.23ops [7]
+local:  avg=149791 max=342132 tile=16384 win=99.20%
+total:  avg=143319 max=366728 tile=16384 win=98.47%
+
+009/013 54320ms 113952.21ops [3]
+local:  avg=147967 max=345560 tile=16384 win=98.60%
+total:  avg=143544 max=348328 tile=16384 win=98.39%
+
+009/013 54532ms 114530.48ops [2]
+local:  avg=149251 max=379064 tile=16384 win=98.90%
+total:  avg=143551 max=385156 tile=16384 win=98.58%
+
+009/013 54454ms 114215.14ops [0]
+local:  avg=148665 max=354204 tile=16384 win=98.50%
+total:  avg=143751 max=354204 tile=16384 win=98.39%
+
+010/012 44922ms 137986.35ops [4]
+local:  avg=148250 max=362252 tile=16384 win=98.90%
+total:  avg=143965 max=385408 tile=16384 win=98.35%
+
+010/012 44650ms 140967.37ops [5]
+local:  avg=150595 max=360544 tile=16384 win=99.00%
+total:  avg=144490 max=362124 tile=16384 win=98.57%
+
+010/013 45657ms 134778.92ops [1]
+local:  avg=147083 max=343004 tile=16384 win=98.60%
+total:  avg=143351 max=358684 tile=16384 win=98.46%
+
+010/012 45218ms 137865.25ops [6]
+local:  avg=149402 max=363132 tile=16384 win=98.10%
+total:  avg=144893 max=385036 tile=16384 win=98.64%
+
+010/013 45606ms 138912.14ops [3]
+local:  avg=152029 max=344028 tile=16384 win=99.10%
+total:  avg=144392 max=348328 tile=16384 win=98.46%
+
+010/012 46165ms 135571.17ops [7]
+local:  avg=149883 max=344004 tile=16384 win=99.20%
+total:  avg=143975 max=366728 tile=16384 win=98.54%
+
+010/013 45455ms 138665.65ops [2]
+local:  avg=151066 max=343048 tile=16384 win=98.40%
+total:  avg=144302 max=385156 tile=16384 win=98.56%
+
+010/013 46159ms 137379.62ops [0]
+local:  avg=152061 max=341148 tile=16384 win=99.10%
+total:  avg=144582 max=354204 tile=16384 win=98.46%
+
+011/012 48856ms 129320.06ops [5]
+local:  avg=151552 max=362092 tile=16384 win=98.80%
+total:  avg=145132 max=362124 tile=16384 win=98.59%
+
+011/012 49626ms 129497.68ops [4]
+local:  avg=154150 max=359560 tile=16384 win=98.90%
+total:  avg=144891 max=385408 tile=16384 win=98.40%
+
+011/013 48738ms 129148.69ops [1]
+local:  avg=151050 max=360428 tile=16384 win=98.70%
+total:  avg=144051 max=360428 tile=16384 win=98.48%
+
+011/012 51370ms 122972.92ops [6]
+local:  avg=151231 max=367696 tile=16384 win=98.40%
+total:  avg=145469 max=385036 tile=16384 win=98.62%
+
+011/013 52927ms 121149.81ops [3]
+local:  avg=153961 max=346708 tile=16384 win=98.80%
+total:  avg=145262 max=348328 tile=16384 win=98.49%
+
+011/012 52825ms 118419.16ops [7]
+local:  avg=149577 max=344176 tile=16384 win=98.70%
+total:  avg=144485 max=366728 tile=16384 win=98.55%
+
+011/013 53097ms 118570.15ops [2]
+local:  avg=150593 max=344536 tile=16384 win=98.70%
+total:  avg=144874 max=385156 tile=16384 win=98.57%
+
+011/013 53476ms 118455.31ops [0]
+local:  avg=151527 max=341692 tile=16384 win=98.90%
+total:  avg=145213 max=354204 tile=16384 win=98.50%
+
+012/012 48115ms 132162.74ops [5]
+local:  avg=152654 max=344020 tile=16384 win=99.30%
+total:  avg=145759 max=362124 tile=16384 win=98.65%
+
+012/012 49419ms 128580.18ops [4]
+local:  avg=152372 max=358244 tile=16384 win=98.90%
+total:  avg=145514 max=385408 tile=16384 win=98.44%
+
+012/013 49169ms 128931.01ops [1]
+local:  avg=151845 max=358896 tile=16384 win=98.90%
+total:  avg=144700 max=360428 tile=16384 win=98.52%
+
+012/012 46492ms 135727.01ops [6]
+local:  avg=150889 max=342304 tile=16384 win=98.70%
+total:  avg=145921 max=385036 tile=16384 win=98.62%
+
+012/012 44955ms 143943.05ops [7]
+local:  avg=155488 max=367824 tile=16384 win=98.70%
+total:  avg=145402 max=367824 tile=16384 win=98.57%
+
+012/013 46118ms 138303.70ops [3]
+local:  avg=152715 max=386968 tile=16384 win=98.70%
+total:  avg=145883 max=386968 tile=16384 win=98.51%
+
+012/013 43716ms 144967.15ops [2]
+local:  avg=151772 max=360572 tile=16384 win=98.40%
+total:  avg=145449 max=385156 tile=16384 win=98.56%
+
+012/013 44825ms 141636.48ops [0]
+local:  avg=152067 max=357624 tile=16384 win=99.30%
+total:  avg=145784 max=357624 tile=16384 win=98.57%
+
+013/013 35799ms 181012.07ops [1]
+local:  avg=155504 max=385104 tile=16384 win=98.70%
+total:  avg=145531 max=385104 tile=16384 win=98.53%
+
+013/013 35845ms 180835.32ops [3]
+local:  avg=155594 max=381568 tile=16384 win=99.10%
+total:  avg=146630 max=386968 tile=16384 win=98.55%
+
+013/013 34741ms 184848.39ops [2]
+local:  avg=153914 max=362320 tile=16384 win=99.10%
+total:  avg=146100 max=385156 tile=16384 win=98.60%
+
+013/013 35039ms 182600.82ops [0]
+local:  avg=153380 max=363324 tile=16384 win=98.90%
+total:  avg=146369 max=363324 tile=16384 win=98.59%
