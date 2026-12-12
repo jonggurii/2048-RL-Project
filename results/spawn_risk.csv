@@ -1,0 +1,10 @@
+panel,depth,games,policy,mean_score,max_score,max_tile,reached_8192,engine_ms
+initial,2p,100,baseline,69732,106508,8192,1,3457
+initial,2p,100,risk,69737,108880,8192,2,3456
+initial,3p,60,baseline,73300,104724,8192,2,32419
+initial,3p,60,risk,75788,108152,8192,5,34124
+confirm,2p,500,baseline,69448,112752,8192,5,15447
+confirm,2p,500,risk,69867,108880,8192,9,15742
+late,2p,500,baseline,69444,107436,8192,4,15378
+late,2p,500,risk,69848,111640,8192,9,15597
+late,2p,500,late-risk,69710,107540,8192,5,15362

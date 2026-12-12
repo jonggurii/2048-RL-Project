@@ -79,6 +79,8 @@ Miscellaneous:
   -s, --seed [SEED]        set the seed for the pseudo-random number
   -p, --parallel [THREAD]  enable lock-free parallelism for all recipes
   -x, --options [OPT]...   specify other options as KEY[=VALUE]
+                           spawn-risk=0..1 penalizes downside at the next spawn (2p+)
+                           spawn-risk-tile=N applies the penalty once a tile reaches N
   -#, --comment [TEXT]...  specify command line comments
   -v, --version            display program build revision and quit
   -?, --help               display this message and quit
@@ -1632,6 +1634,8 @@ struct method {
 			input.clear(), input.str(limit);
 			for (u32& lim : expectimax<source>::limit())
 				lim = n = std::min(next(n) & -2u, n);
+			spawn_risk() = std::clamp(numeric(opt["spawn-risk"].value(0.0)), numeric(0), numeric(1));
+			spawn_risk_tile() = opt["spawn-risk-tile"].value(0u);
 		}
 
 		static inline numeric search_expt(const board& after, u32 depth, clip<feature> range = feature::feats()) {
@@ -1662,13 +1666,42 @@ struct method {
 		}
 
 		static inline numeric estimate(const board& after, clip<feature> range = feature::feats()) {
-			return search_expt(after, depth() - 1, range);
+			u32 remaining = depth() - 1;
+			if (!(spawn_risk() > 0)) return search_expt(after, remaining, range);
+			u32 empty = after.empty();
+			if (!empty || empty > 4) return search_expt(after, remaining, range);
+			if (spawn_risk_tile() && (1u << after.max()) < spawn_risk_tile())
+				return search_expt(after, remaining, range);
+			remaining = std::min(remaining, limit(empty));
+			if (!remaining) return source::estimate(after, range);
+
+			// Apply the downside adjustment only to the next real spawn.
+			// Descendants still use ordinary expectimax and share its cache.
+			std::array<std::array<numeric, 2>, 4> outcomes;
+			numeric mean = 0;
+			u32 index = 0;
+			for (u64it slots = after.where(0); u64 slot = *slots; slots++) {
+				numeric two = search_best(u64(after) | slot, remaining - 1, range);
+				numeric four = search_best(u64(after) | (slot << 1), remaining - 1, range);
+				outcomes[index++] = {two, four};
+				mean += 0.9 * two;
+				mean += 0.1 * four;
+			}
+			mean /= empty;
+			numeric downside = 0;
+			for (u32 i = 0; i < index; ++i) {
+				downside += 0.9 * std::max(mean - outcomes[i][0], numeric(0));
+				downside += 0.1 * std::max(mean - outcomes[i][1], numeric(0));
+			}
+			return mean - spawn_risk() * ((5 - empty) / numeric(4)) * (downside / empty);
 		}
 		static inline numeric optimize(const board& state, numeric updv, clip<feature> range = feature::feats()) {
 			return source::optimize(state, updv, range);
 		}
 
 		static inline u32& depth() { static u32 depth = 1; return depth; }
+		static inline numeric& spawn_risk() { static numeric risk = 0; return risk; }
+		static inline u32& spawn_risk_tile() { static u32 tile = 0; return tile; }
 		static inline u32& depth(u32 n) { return (expectimax<source>::depth() = n); }
 		static inline std::array<u32, 17>& limit() { static std::array<u32, 17> limit = {}; return limit; }
 		static inline u32& limit(u32 e) { return limit()[e]; }
