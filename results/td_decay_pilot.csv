@@ -1,0 +1,11 @@
+train_seed,method,mean,max,reach_8192_pct
+0,constant,34724,67760,0.0
+0,exponential,27434,51616,0.0
+1,constant,34312,60540,0.0
+1,exponential,27549,50332,0.0
+2,constant,34943,66568,0.0
+2,exponential,26448,49724,0.0
+3,constant,33669,60740,0.0
+3,exponential,27665,37728,0.0
+4,constant,33715,60252,0.0
+4,exponential,27562,49724,0.0

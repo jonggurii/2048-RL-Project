@@ -1,0 +1,101 @@
+﻿rank,first_submitted,title,url
+1,2026-12-10,On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models,https://arxiv.org/abs/2612.17319v1
+2,2026-12-10,Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version),https://arxiv.org/abs/2612.17213v1
+3,2026-12-10,From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking,https://arxiv.org/abs/2612.17179v1
+4,2026-12-10,Predictive Dual Ascent for Safe Reinforcement Learning,https://arxiv.org/abs/2612.17100v1
+5,2026-12-10,DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models,https://arxiv.org/abs/2612.17024v1
+6,2026-12-10,Reinforcement Learning for Memory-Aware Equivalence Checking of Quantum Circuits,https://arxiv.org/abs/2612.16973v1
+7,2026-12-10,CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies,https://arxiv.org/abs/2612.16912v1
+8,2026-12-10,Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention,https://arxiv.org/abs/2612.16864v1
+9,2026-12-10,What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness,https://arxiv.org/abs/2612.16829v1
+10,2026-12-10,Recoverability and Intervention Timing When AI Capabilities Outpace Oversight,https://arxiv.org/abs/2612.16820v1
+11,2026-12-10,The Reset Trap in Reinforcement Learning for Predictive Maintenance,https://arxiv.org/abs/2612.16776v1
+12,2026-12-10,Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance,https://arxiv.org/abs/2612.16666v1
+13,2026-12-10,REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation,https://arxiv.org/abs/2612.16579v1
+14,2026-12-10,Context-Aware Intrinsic Reward for LLM Exploration,https://arxiv.org/abs/2612.16560v1
+15,2026-12-10,Unlocking Compositional Visual Generation via Reinforcement Learning,https://arxiv.org/abs/2612.16496v1
+16,2026-12-10,B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents,https://arxiv.org/abs/2612.16400v1
+17,2026-12-10,CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training,https://arxiv.org/abs/2612.16393v1
+18,2026-12-10,STARFlow Policy: Learning Robot Actions with Normalizing Flows,https://arxiv.org/abs/2612.16334v1
+19,2026-12-10,"Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video",https://arxiv.org/abs/2612.16265v1
+20,2026-12-10,Zero-Shot Multi-Agent Graph Reinforcement Learning for Distributed Active Voltage Control,https://arxiv.org/abs/2612.16236v1
+21,2026-12-10,Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in FinTech Data Governance,https://arxiv.org/abs/2612.16198v1
+22,2026-12-10,Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards,https://arxiv.org/abs/2612.16076v1
+23,2026-12-10,How to Train Your Recommender: Ensuring Long-term Fairness,https://arxiv.org/abs/2612.16045v1
+24,2026-12-10,CreSTAL: An In Silico Reinforcement Learning Environment for Targeted Materials Editing,https://arxiv.org/abs/2612.16035v1
+25,2026-12-10,LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine,https://arxiv.org/abs/2612.15928v1
+26,2026-12-09,Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models,https://arxiv.org/abs/2612.15873v1
+27,2026-12-09,Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use,https://arxiv.org/abs/2612.15470v1
+28,2026-12-09,When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers,https://arxiv.org/abs/2612.15632v1
+29,2026-12-09,EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator,https://arxiv.org/abs/2612.15347v1
+30,2026-12-09,C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis,https://arxiv.org/abs/2612.15338v1
+31,2026-12-09,Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning,https://arxiv.org/abs/2612.15129v1
+32,2026-12-09,A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning,https://arxiv.org/abs/2612.15094v1
+33,2026-12-09,Pot of Gold: Efficient and Performant Evolutionary Policy Mixtures for Deep Reinforcement Learning,https://arxiv.org/abs/2612.15047v1
+34,2026-12-09,Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design,https://arxiv.org/abs/2612.15018v1
+35,2026-12-09,OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision,https://arxiv.org/abs/2612.14993v1
+36,2026-12-09,Sparrow: Resource-Efficient On-Device Learning from Limited Outcome Information,https://arxiv.org/abs/2612.14958v1
+37,2026-12-09,OpenFrogNano: Training 4B Coding Agents via Loop RL,https://arxiv.org/abs/2612.14924v1
+38,2026-12-09,SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents,https://arxiv.org/abs/2612.14921v1
+39,2026-12-09,From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL,https://arxiv.org/abs/2612.14873v1
+40,2026-12-09,Recursive Self-Improvement of Large Language Models: A Meta-Analysis,https://arxiv.org/abs/2612.14864v1
+41,2026-12-09,Olympus: A Modular Framework for Training Deployment-Ready Reinforcement Learning-Based Congestion Control,https://arxiv.org/abs/2612.14711v1
+42,2026-12-09,Applying Reinforcement Learning to Fast Matrix Multiplication via Flip Graphs,https://arxiv.org/abs/2612.14593v1
+43,2026-12-09,High-Probability Global Convergence of Stochastic PPO-Clip with Regularized Policy Objectives,https://arxiv.org/abs/2612.14570v1
+44,2026-12-09,Double Take: Verifiable Perception Data and Multi-Turn GRPO for Visual Self-Reflection,https://arxiv.org/abs/2612.14444v1
+45,2026-12-09,Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning,https://arxiv.org/abs/2612.14359v1
+46,2026-12-09,SpireNet: Search-Free Reinforcement Learning across Six Characters in Slay the Spire 2,https://arxiv.org/abs/2612.14299v1
+47,2026-12-09,Variance-Aware Sequence Policy Optimization,https://arxiv.org/abs/2612.14253v1
+48,2026-12-09,Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement,https://arxiv.org/abs/2612.14193v1
+49,2026-12-09,RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data,https://arxiv.org/abs/2612.14150v2
+50,2026-12-08,CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention,https://arxiv.org/abs/2612.14070v1
+51,2026-12-08,Which Way Does the Bias Go? The Implied Objectives of Reward-Dependent Sampling in RLVR,https://arxiv.org/abs/2612.14065v1
+52,2026-12-08,OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents,https://arxiv.org/abs/2612.13675v2
+53,2026-12-08,OfficeRL: Training Office-Editing Agents via Verified Task Synthesis,https://arxiv.org/abs/2612.13448v1
+54,2026-12-08,Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation,https://arxiv.org/abs/2612.13137v1
+55,2026-12-08,PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience,https://arxiv.org/abs/2612.13002v1
+56,2026-12-08,Learning to Cooperate with Emergent Reputation and Consequence Reasoning,https://arxiv.org/abs/2612.12999v1
+57,2026-12-08,Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation,https://arxiv.org/abs/2612.12990v1
+58,2026-12-08,Capturing Inter-Task Reinforcement Learning Dynamics for Adaptive Task-Sampling,https://arxiv.org/abs/2612.12802v1
+59,2026-12-08,Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning,https://arxiv.org/abs/2612.12774v1
+60,2026-12-08,RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation,https://arxiv.org/abs/2612.12668v1
+61,2026-12-08,S2B-STAR: From Counterfactual Shadows to Boundary Feedback in Safe Reinforcement Learning,https://arxiv.org/abs/2612.12642v1
+62,2026-12-08,LiTe: A Linear Probe Is Enough to Stop Latent Reasoning,https://arxiv.org/abs/2612.12575v1
+63,2026-12-08,AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization,https://arxiv.org/abs/2612.12533v1
+64,2026-12-08,Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution,https://arxiv.org/abs/2612.12500v2
+65,2026-12-08,Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations,https://arxiv.org/abs/2612.12468v1
+66,2026-12-08,Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction,https://arxiv.org/abs/2612.12429v1
+67,2026-12-08,MaxSail: Navigating the Sea of Web Information with Agentic Search,https://arxiv.org/abs/2612.12367v1
+68,2026-12-08,Adaptive Traffic Signal Control at the Pingit Intersection: A Comparative Study of Deep Q-Network and Deep Deterministic Policy Gradient Methods,https://arxiv.org/abs/2612.12362v1
+69,2026-12-08,Route Choice as Generative Modeling: On the Equivalence and Generalization of Logit Route Choice via Generative Flow Networks,https://arxiv.org/abs/2612.12346v1
+70,2026-12-07,Content Clipping: Stabilizing Language-Model Training at the Data Source,https://arxiv.org/abs/2612.12169v1
+71,2026-12-07,When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents,https://arxiv.org/abs/2612.12163v1
+72,2026-12-07,Beyond Pooled Corruption Scores: A Frozen-Support Audit for Offline Reinforcement Learning,https://arxiv.org/abs/2612.12125v1
+73,2026-12-07,Acting on an Observational Log: Offline Reinforcement Learning Agents Cannot Identify What Their Actions Cause from the Log Alone,https://arxiv.org/abs/2612.12016v1
+74,2026-12-07,Debugging Tools for Reward Misalignment,https://arxiv.org/abs/2612.11961v1
+75,2026-12-07,Harmony without Uniformity: Towards Weight-Free Multi-Reward Reinforcement Learning,https://arxiv.org/abs/2612.11922v1
+76,2026-12-07,Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own,https://arxiv.org/abs/2612.11691v1
+77,2026-12-07,Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining,https://arxiv.org/abs/2612.11626v1
+78,2026-12-07,A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning,https://arxiv.org/abs/2612.11873v2
+79,2026-12-07,MiniMax-M4: Scaling Model Intelligence Under Compute Constraints,https://arxiv.org/abs/2612.11484v1
+80,2026-12-07,Suppressed Visual Representations Resurge via Knowledge Internalization in Multimodal Reinforcement Learning,https://arxiv.org/abs/2612.11472v1
+81,2026-12-07,Successful Trajectories Are Not Enough: Understanding Model-Dependent RL in Compositional Reasoning,https://arxiv.org/abs/2612.11363v1
+82,2026-12-07,cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding,https://arxiv.org/abs/2612.11346v1
+83,2026-12-07,Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation,https://arxiv.org/abs/2612.11322v1
+84,2026-12-07,"Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy",https://arxiv.org/abs/2612.11204v1
+85,2026-12-07,LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction,https://arxiv.org/abs/2612.11153v2
+86,2026-12-07,Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR,https://arxiv.org/abs/2612.11064v1
+87,2026-12-07,"DecompilAI: Training LLM Decompilers on Behaviour, Not Tests",https://arxiv.org/abs/2612.11061v1
+88,2026-12-07,Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs,https://arxiv.org/abs/2612.11046v1
+89,2026-12-07,State-Assisted Guidance for Efficient Visual Reinforcement Learning,https://arxiv.org/abs/2612.11022v2
+90,2026-12-07,PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion,https://arxiv.org/abs/2612.10992v1
+91,2026-12-07,Hands-on Policy Distillation for Diffusion,https://arxiv.org/abs/2612.10977v1
+92,2026-12-07,CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning,https://arxiv.org/abs/2612.10972v1
+93,2026-12-07,Generative Trajectory Forecasting and Relational Graph Reinforcement Learning for Scalable mmWave RIS Allocation,https://arxiv.org/abs/2612.10903v1
+94,2026-12-07,BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design,https://arxiv.org/abs/2612.10870v1
+95,2026-12-07,Proximal Actor-Critic,https://arxiv.org/abs/2612.10857v1
+96,2026-12-07,IPD: Iterative-Prompt Distillation for Online Domain Adaptation,https://arxiv.org/abs/2612.10844v1
+97,2026-12-07,When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents,https://arxiv.org/abs/2612.11854v1
+98,2026-12-07,TRACE: Explaining Multi-Objective Reinforcement Learning Policies through Trajectory Clustering,https://arxiv.org/abs/2612.10778v1
+99,2026-12-07,Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure,https://arxiv.org/abs/2612.10679v1
+100,2026-12-07,BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine,https://arxiv.org/abs/2612.10515v1
